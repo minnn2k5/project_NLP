@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document AI &amp; Hybrid RAG - Rà soát hợp đồng</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">⚖️</div>
+      <div>
+        <div class="brand-title">LegalTech AI</div>
+        <div class="brand-sub">Document AI &amp; Hybrid RAG</div>
+      </div>
+    </div>
+    <div class="user-box">
+      <div class="avatar">AI</div>
+      <div>
+        <div class="user-name">Cố vấn Pháp lý AI</div>
+        <div class="user-role">Phiên bản 1.0.0 · Core Engine</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#/" data-route="home" class="nav-btn">📊&nbsp; Tổng quan &amp; Rà soát hợp đồng</a>
+      <div class="nav-group">CÔNG CỤ PHÂN TÍCH</div>
+      <a href="#/docs" data-route="docs" class="nav-btn">📋&nbsp; Tài liệu kỹ thuật &amp; Kiến trúc</a>
+      <a href="#/chat" data-route="chat" class="nav-btn">💬&nbsp; Trợ lý tham vấn &amp; Hỏi đáp AI</a>
+      <a href="#/rules" data-route="rules" class="nav-btn">📚&nbsp; Cơ sở tri thức pháp lý</a>
+    </nav>
+
+    <div class="nav-group">KẾT QUẢ THẨM ĐỊNH</div>
+    <div class="side-card" id="side-result">Chưa nạp hợp đồng rà soát</div>
+
+    <div class="side-footer"><span class="dot"></span><span id="side-status">Đang kết nối…</span></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Mở menu">☰</button>
+      <div class="topbar-title"><span>⚖️</span><span id="topbar-title"></span></div>
+      <div class="topbar-badge">TRẠNG THÁI: TRỰC TUYẾN</div>
+    </header>
+
+    <div id="access-banner" class="banner banner-warn" hidden>
+      <b>🔒 Ứng dụng yêu cầu mã truy cập.</b>
+      <input id="access-input" type="password" placeholder="Nhập mã truy cập" autocomplete="off">
+      <button class="btn btn-primary btn-sm" id="access-save">Xác nhận</button>
+    </div>
+    <div id="notice-banner" class="banner banner-info" hidden></div>
+
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
