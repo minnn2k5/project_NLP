@@ -1,0 +1,10 @@
+# Phụ thuộc cho bản triển khai VERCEL (FastAPI + giao diện tĩnh trong public/).
+# Cố ý KHÔNG có streamlit để bundle nhẹ. App Streamlit dùng NLP333/requirements.txt.
+fastapi>=0.115.0
+python-multipart>=0.0.9
+pydantic>=2.10.0
+openai>=1.50.0
+python-dotenv>=1.0.0
+python-docx>=1.1.0
+pypdf>=5.0.0
+pillow>=10.0.0
